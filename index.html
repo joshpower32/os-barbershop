@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'S Barbershop — Stoney Creek, Hamilton</title>
+    <meta name="description" content="O'S Barbershop at 3 Lockport Way, Stoney Creek — skin fades, beard line-ups, hot towel shaves, kids and senior cuts. Rated 4.9 on Google. Book online or call (289) 649-0707.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preload" as="image" href="assets/inside-view-1.jpg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===== Demo ribbon (remove for the live site) ===== -->
+    <div class="demo-ribbon" id="demoRibbon">
+        Concept website prepared for O'S Barbershop by <strong>PowerStudio</strong>
+    </div>
+
+    <!-- ===== Header / Nav ===== -->
+    <header class="site-header" id="top">
+        <div class="wrap nav">
+            <a href="#top" class="brand">
+                <img src="assets/logo-1.jpg" alt="" class="brand-logo" width="36" height="36">
+                <span class="brand-name">O'S <span class="brand-sub">Barbershop</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+            <nav class="nav-links" id="navLinks" aria-label="Primary">
+                <a href="#gallery">Cuts</a>
+                <a href="#services">Services</a>
+                <a href="#shop">The Shop</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Visit</a>
+                <a href="#booking" class="nav-cta">Book Now</a>
+            </nav>
+        </div>
+        <div class="pole-stripe" aria-hidden="true"></div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+            <div class="hero-copy">
+                <p class="eyebrow">Stoney Creek · Hamilton, ON</p>
+                <h1>Clean fades.<br>Sharp lines.<br><span class="hl">Every time.</span></h1>
+                <p class="lede">Skin fades, tapers, textured tops, beard work and kids cuts, done right in a shop you'll want to come back to.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#booking">Book Your Cut</a>
+                    <a class="btn btn-ghost" href="#gallery">See Our Work</a>
+                </div>
+                <a class="rating-badge" href="#reviews" data-rating></a>
+                <ul class="hero-points">
+                    <li>✂ Skin fades</li>
+                    <li>🪒 Hot towel shaves</li>
+                    <li>👦 Kids &amp; seniors</li>
+                </ul>
+            </div>
+            <div class="hero-card">
+                <img src="assets/logo-1.jpg" alt="O'S Barbershop logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section id="gallery" class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <p class="eyebrow">Fresh out the chair</p>
+                <h2>Recent Cuts</h2>
+                <p>Real work from the O's chairs. Tap any photo to see it bigger.</p>
+            </div>
+            <div class="cuts-grid" id="cutsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" class="section section-dark">
+        <div class="wrap">
+            <div class="section-head">
+                <p class="eyebrow">Menu</p>
+                <h2>Services</h2>
+                <p>Straightforward pricing. Ask your barber about anything not listed.</p>
+            </div>
+            <div class="services-grid" id="servicesGrid"></div>
+            <p class="services-note" id="servicesNote"></p>
+        </div>
+    </section>
+
+    <!-- ===== The Shop ===== -->
+    <section id="shop" class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <p class="eyebrow">Step inside</p>
+                <h2>The Shop</h2>
+                <p>Exposed brick, classic chairs, and a full wall of grooming products to take home.</p>
+            </div>
+            <div class="shop-grid" id="shopGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== Reviews ===== -->
+    <section id="reviews" class="section section-dark">
+        <div class="wrap">
+            <div class="section-head">
+                <p class="eyebrow">What clients say</p>
+                <h2>Rated 4.9 on Google</h2>
+                <p data-rating></p>
+            </div>
+            <div class="reviews-grid" id="reviewsGrid"></div>
+            <p class="reviews-more"><a id="reviewsLink" href="#" target="_blank" rel="noopener">Read all reviews on Google →</a></p>
+        </div>
+    </section>
+
+    <!-- ===== Booking ===== -->
+    <section id="booking" class="section section-tint">
+        <div class="wrap">
+            <div class="section-head">
+                <p class="eyebrow">Skip the wait</p>
+                <h2>Book Your Appointment</h2>
+                <p>Pick a service and time, and we'll confirm by text or email.</p>
+            </div>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <select id="service" name="service" required>
+                        <option value="">— Select a service —</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <select id="time" name="time" required>
+                            <option value="">— Select time —</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Notes (optional)</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="e.g. low skin fade, keep length on top"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Booking</button>
+                <p id="bookNote" class="form-note"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== Visit / Contact ===== -->
+    <section id="contact" class="section section-dark">
+        <div class="wrap">
+            <div class="section-head">
+                <p class="eyebrow">Come through</p>
+                <h2>Visit O'S</h2>
+            </div>
+            <div class="visit-grid">
+                <div class="visit-photo">
+                    <img src="assets/outside-view-1.jpg" alt="O'S Barbershop storefront at 3 Lockport Way">
+                </div>
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <h3>Hours</h3>
+                        <ul class="hours" id="hoursList"></ul>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Location</h3>
+                        <p id="addressText"></p>
+                        <a class="btn btn-ghost btn-sm" id="mapsLink" href="#" target="_blank" rel="noopener">Get Directions</a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Contact</h3>
+                        <p>
+                            <a id="phoneLink" class="phone-big" href="#"></a><br>
+                            <a id="emailLink" href="#"></a>
+                        </p>
+                        <div class="social-links" id="socialLinks"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="pole-stripe" aria-hidden="true"></div>
+        <div class="wrap footer-content">
+            <p>&copy; <span id="year"></span> O'S Barbershop · 3 Lockport Way, Stoney Creek, ON</p>
+            <p class="footer-social" id="footerSocial"></p>
+            <p class="footer-credits">Website by <strong>PowerStudio</strong></p>
+        </div>
+    </footer>
+
+    <!-- ===== Lightbox ===== -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+        <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">❮</button>
+        <img id="lbImg" src="" alt="">
+        <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">❯</button>
+    </div>
+
+    <!-- ===== Toast ===== -->
+    <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
